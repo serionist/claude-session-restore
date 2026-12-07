@@ -13,9 +13,9 @@
     "setup": "node tools/setup.ts"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.306",
-    "@biomejs/biome": "2.6.2",
-    "@types/node": "24.19.2",
+    "@anthropic-ai/claude-code": "2.1.332",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "24.19.4",
     "typescript": "6.0.3"
   }
 }
